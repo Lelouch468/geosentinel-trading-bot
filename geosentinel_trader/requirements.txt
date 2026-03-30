@@ -1,0 +1,16 @@
+ccxt
+pandas
+pandas-ta
+requests
+praw
+tweepy
+googlesearch-python
+chromadb
+google-generativeai
+streamlit
+schedule
+python-dotenv
+pytrends
+plotly
+kaleido
+numpy

@@ -1,0 +1,13 @@
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+venv/
+node_modules/
+# Ignore AI Memory and Database files
+chroma_db/
+*.bin
+*.parquet
+*.sqlite3
